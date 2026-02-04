@@ -1,0 +1,13 @@
+{
+  "accounts": [
+    { "uid": "user1", "pin": "1234", "balance": 5650.0 },
+    { "uid": "user2", "pin": "5678", "balance": 2300.0 }
+  ],
+  "admins": [
+    { "uid": "admin", "pin": "9999" },
+    { "uid": "tech1", "pin": "1111" },
+    { "uid": "tech2", "pin": "2222" }
+  ],
+  "machine_balance": 19950.0,
+  "paper_count": 499
+}
